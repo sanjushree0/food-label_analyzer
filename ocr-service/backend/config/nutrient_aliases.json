@@ -1,0 +1,127 @@
+{
+  "_comment": "Maps canonical nutrient names to their known label aliases. Add new aliases here - no Python changes required. Matching is case-insensitive and whitespace-normalized. Includes common OCR-error variants (l/1, o/0, e/c confusions).",
+  "serving": [
+    "serving size",
+    "serving",
+    "serving_size",
+    "portion",
+    "portion size",
+    "servlng size",
+    "serving slze"
+  ],
+  "energy": [
+    "calories",
+    "energy",
+    "calorie",
+    "energy value",
+    "kcal",
+    "energv",
+    "enerqy",
+    "calorles",
+    "cal0ries"
+  ],
+  "fat": [
+    "total fat",
+    "totalfat",
+    "fat",
+    "fats",
+    "total fats",
+    "t0tal fat",
+    "tota1 fat",
+    "totai fat"
+  ],
+  "saturated_fat": [
+    "saturated fat",
+    "saturatedfat",
+    "saturated_fat",
+    "sat fat",
+    "sat. fat",
+    "saturates",
+    "of which saturates",
+    "saturaled fat",
+    "salurated fat"
+  ],
+  "trans_fat": [
+    "trans fat",
+    "transfat",
+    "trans_fat",
+    "trans fatty acids",
+    "lrans fat"
+  ],
+  "cholesterol": [
+    "cholesterol",
+    "cholesterols",
+    "choleslerol",
+    "ch0lesterol"
+  ],
+  "sodium": [
+    "sodium",
+    "sodlum",
+    "s0dium",
+    "sodiurn"
+  ],
+  "salt": [
+    "salt",
+    "sait",
+    "sa1t"
+  ],
+  "carbohydrates": [
+    "total carbohydrate",
+    "total carbohydrates",
+    "totalcarbohydrate",
+    "totalcarbohydrates",
+    "carbohydrate",
+    "carbohydrates",
+    "carbs",
+    "carb",
+    "carbohydrale",
+    "carbohydrales",
+    "carbohvdrate",
+    "carb0hydrate",
+    "total carbohydrale"
+  ],
+  "fiber": [
+    "dietary fiber",
+    "dietary fibre",
+    "dietaryfiber",
+    "dietaryfibre",
+    "fiber",
+    "fibre",
+    "dietary flber",
+    "dielary fiber",
+    "dletary fibre",
+    "flber",
+    "flbre"
+  ],
+  "sugars": [
+    "total sugars",
+    "total sugar",
+    "totalsugars",
+    "sugars",
+    "sugar",
+    "of which sugars",
+    "sugams",
+    "suqars",
+    "t0tal sugars"
+  ],
+  "added_sugar": [
+    "added sugar",
+    "added sugars",
+    "addedsugar",
+    "addedsugars",
+    "incl. added sugars",
+    "includes added sugars",
+    "added suqars",
+    "added sugams"
+  ],
+  "protein": [
+    "protein",
+    "proteins",
+    "prot.",
+    "prot",
+    "proteln",
+    "prote1n",
+    "protien",
+    "pr0tein"
+  ]
+}

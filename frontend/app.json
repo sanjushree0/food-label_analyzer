@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "NutriScan",
+    "slug": "nutriscan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "splash": {
+      "backgroundColor": "#166534"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow NutriScan to access your photos to scan food labels.",
+          "cameraPermission": "Allow NutriScan to use the camera to capture food labels."
+        }
+      ]
+    ]
+  }
+}
